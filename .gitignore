@@ -24,7 +24,7 @@ Thumbs.db
 *.log
 
 # Model files (optional - remove if you WANT to upload model)
-# model.pkl
+model.pkl
 
 # Data files (optional)
 # *.csv
