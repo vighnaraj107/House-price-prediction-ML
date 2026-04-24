@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Model files (optional - remove if you WANT to upload model)
+# model.pkl
+
+# Data files (optional)
+# *.csv
+
+# Streamlit cache
+.streamlit/
+
+# Temporary files
+*.tmp
+*.temp
